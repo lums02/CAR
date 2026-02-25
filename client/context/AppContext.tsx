@@ -12,8 +12,13 @@ export interface Service {
 export interface Technician {
   id: string;
   name: string;
+  title: string;
   specialties: string[];
   available: boolean;
+  experience: string;
+  rating: number;
+  description: string;
+  image?: string;
 }
 
 export interface Order {
@@ -101,21 +106,33 @@ export const AppProvider: React.FC<{ children: React.ReactNode }> = ({ children 
   const technicians: Technician[] = [
     {
       id: 'tech1',
-      name: 'Mécanicien Pro',
+      name: 'Marc Dupont',
+      title: 'Mécanicien Pro',
       specialties: ['Réparations', 'Maintenance', 'Diagnostic'],
       available: true,
+      experience: '15 ans',
+      rating: 4.9,
+      description: 'Expert en mécanique générale avec plus de 15 ans d\'expérience. Spécialisé dans les réparations moteur, transmission et systèmes de freinage. Certifié pour tous les types de véhicules.',
     },
     {
       id: 'tech2',
-      name: 'Électricien Auto',
-      specialties: ['Électricité', 'Batterie', 'Systèmes électriques'],
+      name: 'Sophie Laurent',
+      title: 'Électricien Auto',
+      specialties: ['Batterie', 'Alternateur', 'Systèmes électriques'],
       available: true,
+      experience: '12 ans',
+      rating: 4.8,
+      description: 'Spécialiste en systèmes électriques automobiles. Diagnostique et répare tous types de défaillances électriques. Maintenance batterie et alternateur incluse.',
     },
     {
       id: 'tech3',
-      name: 'Électronicien Expert',
-      specialties: ['Électronique', 'Infotainment', 'Systèmes numériques'],
+      name: 'Jean Moreau',
+      title: 'Électronicien Expert',
+      specialties: ['Infotainment', 'GPS', 'Systèmes embarqués'],
       available: true,
+      experience: '10 ans',
+      rating: 4.7,
+      description: 'Expert en systèmes électroniques et numériques du véhicule. Programmation, diagnostic et réparation des systèmes embarqués, GPS, et infotainment.',
     },
   ];
 

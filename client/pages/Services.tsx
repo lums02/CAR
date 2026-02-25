@@ -105,79 +105,95 @@ export default function Services() {
         </div>
       </section>
 
-      {/* Additional Services Section */}
+      {/* Technicians Section */}
       <section className="section-padding bg-white">
         <div className="max-w-7xl mx-auto">
-          <h2 className="text-4xl font-bold text-primary mb-12 text-center">
-            Services Additionnels
-          </h2>
+          <div className="text-center mb-12">
+            <h2 className="text-4xl font-bold text-primary mb-4">
+              Services Additionnels - Notre Équipe Spécialisée
+            </h2>
+            <p className="text-lg text-muted-foreground max-w-2xl mx-auto">
+              Découvrez nos prestataires experts pour tous vos besoins automobiles complémentaires
+            </p>
+          </div>
 
-          <div className="grid md:grid-cols-3 gap-8">
-            <div className="service-card">
-              <div className="text-5xl mb-4">🔧</div>
-              <h3 className="text-2xl font-bold text-primary mb-2">Mécanicien</h3>
-              <p className="text-muted-foreground mb-6">
-                Expertise en réparation et maintenance automobile
-              </p>
-              <ul className="space-y-2">
-                <li className="flex items-center gap-2">
-                  <Check size={18} className="text-accent" />
-                  <span>Réparations générales</span>
-                </li>
-                <li className="flex items-center gap-2">
-                  <Check size={18} className="text-accent" />
-                  <span>Maintenance</span>
-                </li>
-                <li className="flex items-center gap-2">
-                  <Check size={18} className="text-accent" />
-                  <span>Diagnostic moteur</span>
-                </li>
-              </ul>
-            </div>
+          <div className="bg-gradient-to-br from-primary/5 to-accent/5 rounded-2xl p-8 md:p-12 border border-border mb-8">
+            <div className="grid md:grid-cols-3 gap-8 text-center">
+              <div>
+                <div className="text-5xl mb-4">🔧</div>
+                <h3 className="text-xl font-bold text-primary mb-2">Mécanicien</h3>
+                <p className="text-muted-foreground text-sm mb-4">
+                  Expert en réparation et maintenance automobile
+                </p>
+                <ul className="space-y-2 text-sm text-muted-foreground">
+                  <li className="flex items-center justify-center gap-2">
+                    <Check size={16} className="text-accent" />
+                    Réparations générales
+                  </li>
+                  <li className="flex items-center justify-center gap-2">
+                    <Check size={16} className="text-accent" />
+                    Maintenance
+                  </li>
+                  <li className="flex items-center justify-center gap-2">
+                    <Check size={16} className="text-accent" />
+                    Diagnostic moteur
+                  </li>
+                </ul>
+              </div>
 
-            <div className="service-card">
-              <div className="text-5xl mb-4">⚡</div>
-              <h3 className="text-2xl font-bold text-primary mb-2">Électricien</h3>
-              <p className="text-muted-foreground mb-6">
-                Spécialiste des systèmes électriques automobiles
-              </p>
-              <ul className="space-y-2">
-                <li className="flex items-center gap-2">
-                  <Check size={18} className="text-accent" />
-                  <span>Batterie et alternateur</span>
-                </li>
-                <li className="flex items-center gap-2">
-                  <Check size={18} className="text-accent" />
-                  <span>Système électrique</span>
-                </li>
-                <li className="flex items-center gap-2">
-                  <Check size={18} className="text-accent" />
-                  <span>Réparation éclairage</span>
-                </li>
-              </ul>
-            </div>
+              <div>
+                <div className="text-5xl mb-4">⚡</div>
+                <h3 className="text-xl font-bold text-primary mb-2">Électricien</h3>
+                <p className="text-muted-foreground text-sm mb-4">
+                  Spécialiste des systèmes électriques
+                </p>
+                <ul className="space-y-2 text-sm text-muted-foreground">
+                  <li className="flex items-center justify-center gap-2">
+                    <Check size={16} className="text-accent" />
+                    Batterie et alternateur
+                  </li>
+                  <li className="flex items-center justify-center gap-2">
+                    <Check size={16} className="text-accent" />
+                    Système électrique
+                  </li>
+                  <li className="flex items-center justify-center gap-2">
+                    <Check size={16} className="text-accent" />
+                    Réparation éclairage
+                  </li>
+                </ul>
+              </div>
 
-            <div className="service-card">
-              <div className="text-5xl mb-4">🖥️</div>
-              <h3 className="text-2xl font-bold text-primary mb-2">Électronicien</h3>
-              <p className="text-muted-foreground mb-6">
-                Expert en systèmes électroniques et numériques
-              </p>
-              <ul className="space-y-2">
-                <li className="flex items-center gap-2">
-                  <Check size={18} className="text-accent" />
-                  <span>Infotainment</span>
-                </li>
-                <li className="flex items-center gap-2">
-                  <Check size={18} className="text-accent" />
-                  <span>Systèmes numériques</span>
-                </li>
-                <li className="flex items-center gap-2">
-                  <Check size={18} className="text-accent" />
-                  <span>Diagnostic électronique</span>
-                </li>
-              </ul>
+              <div>
+                <div className="text-5xl mb-4">🖥️</div>
+                <h3 className="text-xl font-bold text-primary mb-2">Électronicien</h3>
+                <p className="text-muted-foreground text-sm mb-4">
+                  Expert en systèmes numériques
+                </p>
+                <ul className="space-y-2 text-sm text-muted-foreground">
+                  <li className="flex items-center justify-center gap-2">
+                    <Check size={16} className="text-accent" />
+                    Infotainment
+                  </li>
+                  <li className="flex items-center justify-center gap-2">
+                    <Check size={16} className="text-accent" />
+                    Systèmes numériques
+                  </li>
+                  <li className="flex items-center justify-center gap-2">
+                    <Check size={16} className="text-accent" />
+                    Diagnostic électronique
+                  </li>
+                </ul>
+              </div>
             </div>
+          </div>
+
+          <div className="text-center">
+            <Link
+              to="/technicians"
+              className="btn-primary inline-block"
+            >
+              Voir la Liste Complète des Prestataires
+            </Link>
           </div>
         </div>
       </section>
