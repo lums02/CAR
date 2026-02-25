@@ -6,7 +6,7 @@ import { Sparkles, Clock, Award, Shield } from 'lucide-react';
 const services = [
   {
     id: 'exterior',
-    title: 'Nettoyage Extérieur',
+    title: 'Nettoyage Extérieur/LAUCLASS EKUMU ',
     description: 'Lavage complet et lustrage de votre véhicule',
     image: 'https://images.pexels.com/photos/31104041/pexels-photo-31104041.png',
     color: 'bg-blue-50',
