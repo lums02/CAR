@@ -8,21 +8,21 @@ const services = [
     id: 'exterior',
     title: 'Nettoyage Extérieur',
     description: 'Lavage complet et lustrage de votre véhicule',
-    icon: '🚗',
+    image: 'https://images.pexels.com/photos/31104041/pexels-photo-31104041.png',
     color: 'bg-blue-50',
   },
   {
     id: 'interior',
     title: 'Nettoyage Intérieur',
     description: 'Intérieur impeccable pour votre confort',
-    icon: '🪑',
+    image: 'https://images.pexels.com/photos/14533601/pexels-photo-14533601.jpeg',
     color: 'bg-purple-50',
   },
   {
     id: 'complete',
     title: 'Forfait Complet',
     description: 'Solution tout-en-un complète et efficace',
-    icon: '⭐',
+    image: 'https://images.pexels.com/photos/31104041/pexels-photo-31104041.png',
     color: 'bg-amber-50',
   },
 ];
@@ -104,16 +104,22 @@ export default function Index() {
           <div className="grid md:grid-cols-3 gap-8">
             {services.map((service) => (
               <Link key={service.id} to="/services">
-                <div
-                  className={`${service.color} rounded-2xl p-8 h-full hover:shadow-xl transition-all cursor-pointer transform hover:-translate-y-2`}
-                >
-                  <div className="text-6xl mb-4">{service.icon}</div>
-                  <h3 className="text-2xl font-bold text-primary mb-2">
-                    {service.title}
-                  </h3>
-                  <p className="text-muted-foreground">
-                    {service.description}
-                  </p>
+                <div className="rounded-2xl overflow-hidden h-full hover:shadow-2xl transition-all cursor-pointer transform hover:-translate-y-2 bg-white border border-border">
+                  <div className="h-64 overflow-hidden bg-gray-200">
+                    <img
+                      src={service.image}
+                      alt={service.title}
+                      className="w-full h-full object-cover hover:scale-110 transition-transform duration-300"
+                    />
+                  </div>
+                  <div className="p-6">
+                    <h3 className="text-2xl font-bold text-primary mb-2">
+                      {service.title}
+                    </h3>
+                    <p className="text-muted-foreground">
+                      {service.description}
+                    </p>
+                  </div>
                 </div>
               </Link>
             ))}
