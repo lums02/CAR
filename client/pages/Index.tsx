@@ -155,7 +155,7 @@ export default function Index() {
         </div>
       </section>
 
-      {/* Call to Action Section */}
+      {/* Call to Action Section j */}
       <section className="section-padding bg-gradient-to-r from-primary to-blue-900 text-white">
         <div className="max-w-4xl mx-auto text-center">
           <h2 className="text-4xl font-bold mb-6">
